@@ -10,8 +10,8 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Getting Started
 
-* [Installation instructions](https://github.com/Zentetsu/SharedMemory/wiki/install)
-* [Tutorial](https://github.com/Zentetsu/SharedMemory/wiki/tutorial)
+* [Installation instructions](https://github.com/Zentetsu/SharedMemory/wiki/Installation)
+* [Tutorial](https://github.com/Zentetsu/SharedMemory/wiki/Tutorial)
 
 # Package Reference
 
