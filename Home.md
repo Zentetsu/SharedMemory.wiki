@@ -15,6 +15,6 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Package Reference
 
-* [SharedMemory Class](SharedMemory.md)
-* [SMError exception](SMError.md)
+* [SharedMemory Class](https://github.com/Zentetsu/SharedMemory/wiki/SharedMemory)
+* [SMError](https://github.com/Zentetsu/SharedMemory/wiki/SMError)
 
