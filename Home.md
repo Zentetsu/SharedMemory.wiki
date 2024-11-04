@@ -10,14 +10,11 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Getting Started
 
-* [Installation instructions](source/notes/install.md)
-* [Tutorial](source/notes/tutorial.md)
+* [Installation instructions](install.md)
+* [Tutorial](tutorial.md)
 
 # Package Reference
 
-* [SharedMemory Class](source/modules/SharedMemory.md)
-* [SMError exception](source/modules/SMError.md)
+* [SharedMemory Class](SharedMemory.md)
+* [SMError exception](SMError.md)
 
-# Indices and tables
-
-* [Index](genindex.md)
