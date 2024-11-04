@@ -1,10 +1,6 @@
 <a id="SharedMemory"></a>
 
-# SharedMemory
-
-<a id="SharedMemory.SharedMemory"></a>
-
-## SharedMemory Objects
+# SharedMemory Object
 
 ```python
 class SharedMemory()
@@ -14,7 +10,7 @@ Shared Memory class.
 
 <a id="SharedMemory.SharedMemory.__init__"></a>
 
-#### \_\_init\_\_
+## Constructor
 
 ```python
 def __init__(name: str,
@@ -45,7 +41,7 @@ Class constructor.
 
 <a id="SharedMemory.SharedMemory.restart"></a>
 
-#### restart
+## restart
 
 ```python
 def restart() -> None
@@ -55,7 +51,7 @@ Restart the shared memory space.
 
 <a id="SharedMemory.SharedMemory.close"></a>
 
-#### close
+## close
 
 ```python
 def close() -> None
@@ -65,7 +61,7 @@ Close the shared memory space.
 
 <a id="SharedMemory.SharedMemory.setValue"></a>
 
-#### setValue
+## setValue
 
 ```python
 def setValue(value: any, mutex: bool = False) -> bool
@@ -85,7 +81,7 @@ Set the shared memory value.
 
 <a id="SharedMemory.SharedMemory.getValue"></a>
 
-#### getValue
+## getValue
 
 ```python
 def getValue(mutex: bool = False) -> any
@@ -104,7 +100,7 @@ Return the shared memory value.
 
 <a id="SharedMemory.SharedMemory.getType"></a>
 
-#### getType
+## getType
 
 ```python
 def getType() -> type
@@ -118,7 +114,7 @@ Return data type of shared momory.
 
 <a id="SharedMemory.SharedMemory.getAvailability"></a>
 
-#### getAvailability
+## getAvailability
 
 ```python
 def getAvailability() -> bool
@@ -132,7 +128,7 @@ Return the availability of Shared Memory.
 
 <a id="SharedMemory.SharedMemory.exportToJSON"></a>
 
-#### exportToJSON
+## exportToJSON
 
 ```python
 def exportToJSON(path: str) -> None
@@ -144,114 +140,8 @@ Export dict to JSON file.
 
 - `path` _str_ - file path
 
-<a id="SharedMemory.SharedMemory.__getitem__"></a>
 
-#### \_\_getitem\_\_
-
-```python
-def __getitem__(key: any) -> any
-```
-
-Get item value from the shared data.
-
-**Arguments**:
-
-- `key` _any_ - key
-
-<a id="SharedMemory.SharedMemory.__setitem__"></a>
-
-#### \_\_setitem\_\_
-
-```python
-def __setitem__(key: any, value: any) -> None
-```
-
-Update data of the shared space.
-
-**Arguments**:
-
-- `key` _str_ - key
-- `value` _any_ - new key value
-
-<a id="SharedMemory.SharedMemory.__len__"></a>
-
-#### \_\_len\_\_
-
-```python
-def __len__() -> int
-```
-
-Return the size of the shared data.
-
-**Returns**:
-
-- `int` - size of the shared data
-
-
-**Raises**:
-
-- `TypeError` - raise an error when this method is called and tha data shared type is not a dict
-
-<a id="SharedMemory.SharedMemory.__contains__"></a>
-
-#### \_\_contains\_\_
-
-```python
-def __contains__(key: any) -> bool
-```
-
-Check if an element is into the shared data.
-
-**Arguments**:
-
-- `key` _any_ - Element to find
-
-
-**Returns**:
-
-- `bool` - boolean to determine if the element is or not into the shared data
-
-
-**Raises**:
-
-- `TypeError` - raise an error when this method is called and tha data shared type is not a dict
-
-<a id="SharedMemory.SharedMemory.__delitem__"></a>
-
-#### \_\_delitem\_\_
-
-```python
-def __delitem__(key: any) -> None
-```
-
-Remove an element from the shared data.
-
-**Arguments**:
-
-- `key` _any_ - Element to remove
-
-
-**Raises**:
-
-- `TypeError` - raise an error when this method is called and tha data shared type is not a dict
-
-<a id="SharedMemory.SharedMemory.__repr__"></a>
-
-#### \_\_repr\_\_
-
-```python
-def __repr__() -> str
-```
-
-Print value of the Client Class instance.
-
-**Returns**:
-
-- `str` - printable value of Client Class instance
-
-<a id="SharedMemory.SharedMemory.getSharedMemorySpace"></a>
-
-#### getSharedMemorySpace
+## getSharedMemorySpace
 
 ```python
 @staticmethod
@@ -262,7 +152,7 @@ Get list of all shared memory space.
 
 <a id="SharedMemory.SharedMemory.cleanSharedMemorySpace"></a>
 
-#### cleanSharedMemorySpace
+## cleanSharedMemorySpace
 
 ```python
 @staticmethod
@@ -273,7 +163,7 @@ Clean all shared memory space.
 
 <a id="SharedMemory.SharedMemory.killManager"></a>
 
-#### killManager
+## killManager
 
 ```python
 @staticmethod
