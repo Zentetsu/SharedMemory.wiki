@@ -11,7 +11,8 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 # Getting Started
 
 * [Installation instructions](https://github.com/Zentetsu/SharedMemory/wiki/Installation)
-* [Tutorial](https://github.com/Zentetsu/SharedMemory/wiki/Tutorial)
+* [Tutorial](https://github.com/Zentetsu/SharedMemory/wiki/Tutorial): simple example
+* [JSON](https://github.com/Zentetsu/SharedMemory/wiki/JSON): structure the shared data
 
 # Package Reference
 
