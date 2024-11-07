@@ -1,6 +1,6 @@
 <a id="SMError"></a>
 
-# SMTypeError Objects
+## SMTypeError Objects
 
 ```python
 class SMTypeError(Exception)
