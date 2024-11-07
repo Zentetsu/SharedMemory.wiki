@@ -1,4 +1,3 @@
-# JSON Structure
 It's possible to define the shared memory via a `JSON` file.
 
 ## Pre-defined data
