@@ -1,4 +1,3 @@
-# Tutorial
 Short example of Client-Server execution in two instances of ipython.
 
 ## Client side
