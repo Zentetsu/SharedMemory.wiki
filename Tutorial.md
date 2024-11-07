@@ -2,7 +2,7 @@
 Short example of Client-Server execution in two instances of ipython.
 
 ## Client side
-It's possible to define a specific size for the shared memory by using `size`option.
+__INFO__: It's possible to define a specific size for the shared memory by using `size`option.
 ```python
 In [1]: from SharedMemory import SharedMemory
 
